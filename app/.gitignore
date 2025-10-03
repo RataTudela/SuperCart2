@@ -1,0 +1,25 @@
+# Archivos de configuración local
+.idea/
+*.iml
+local.properties
+
+# Archivos de construcción
+/build/
+**/build/
+
+# Gradle
+.gradle/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Claves / certificados
+*.keystore
+*.jks
+
+# Logs
+*.log
+
+# VS Code (por si usas)
+.vscode/
