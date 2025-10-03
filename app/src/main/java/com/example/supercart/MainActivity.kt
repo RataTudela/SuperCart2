@@ -11,6 +11,9 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
+import com.example.supercart.ui.theme.Conversation
+import com.example.supercart.ui.theme.Message
+import com.example.supercart.ui.theme.MessageCard
 import com.example.supercart.ui.theme.SuperCartTheme
 
 class MainActivity : ComponentActivity() {
@@ -19,13 +22,15 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             SuperCartTheme {
-                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Greeting(
-                        name = "Android",
-                        modifier = Modifier.padding(innerPadding)
-                    )
+                Conversation(listOf(
+                    Message("Rata", "Hey, take a look at Jetpack Compose, it's great!"),
+                    Message("Android", "Yeah, it's the future of UI in Android."),
+                    Message("Chamoy", "I love Jetpack Compose 😺"),
+                    Message("Rata", "Shall we try it with a LazyColumn?"),
+                    Message("Android", "Of course! Much cleaner UI.")
+                ))
                 }
-            }
+
         }
     }
 }
